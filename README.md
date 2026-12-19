@@ -1,10 +1,6 @@
 <h1 align="center">Hi there, I'm l1th1um 👋</h1>
 
 <p align="center">
-  <img width="600" src="assets/adderal.gif" alt="Kernel panic on adderal"/>
-</p>
-
-<p align="center">
   <a href="https://t.me/@k3rnelpan1x" target="_blank">
     <img src="https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>

@@ -20,13 +20,6 @@
 
 ---
 
-### 🎖️ Achievments
-- 🥇 WRO Future Innovators Junior 2026 Regional - First place
-- 🥈 WRO Future Innovators Junior 2026 Almaty - Second place
-- 🌱🥇 NIS Project Fest Computer Science 2025 School stage - First place
-- 🌱🥇 Computer Science Junior Olympiad School stage - First place
-- 🌱📜 Computer Science Junior Olympiad Network stage - Certificate
-
 ### 📚 Tech Stack
 
 <details open>
